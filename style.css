@@ -1,0 +1,49 @@
+/* Simple styling just to make the app look clean */
+body {
+  font-family: Arial, sans-serif;
+  background: #eef;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  width: 300px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.search-box {
+  margin-bottom: 15px;
+}
+
+input {
+  padding: 8px;
+  width: 65%;
+}
+
+button {
+  padding: 8px 12px;
+  background: #3366cc;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #254b8a;
+}
+
+.hidden {
+  display: none;
+}
+
+#error {
+  color: red;
+  margin: 10px 0;
+}
